@@ -10,6 +10,10 @@ Bio of the [team members](https://github.com/aamerk2/Code-Debuggers/wiki/Team)
 
 [MOM](https://github.com/aamerk2/Code-Debuggers/wiki/Minutes-of-Meeting)
 
+## Project Charter
+
+[Project Charter](https://github.com/aamerk2/Code-Debuggers/wiki/Project-Charter)
+
 
 
 
