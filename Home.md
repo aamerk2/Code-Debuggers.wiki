@@ -6,6 +6,10 @@ This is a closed group for assignments.
 
 Bio of the [team members](https://github.com/aamerk2/Code-Debuggers/wiki/Team)
 
+## Minutes of Meeting
+
+
+
 
 
 
