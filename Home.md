@@ -8,6 +8,8 @@ Bio of the [team members](https://github.com/aamerk2/Code-Debuggers/wiki/Team)
 
 ## Minutes of Meeting
 
+[MOM](https://github.com/aamerk2/Code-Debuggers/wiki/Minutes-of-Meeting)
+
 
 
 
