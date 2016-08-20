@@ -91,3 +91,5 @@ New Issues N/A_____________________________________________________________
 Action Item Static Code Review Person Responsible Whole Team Completion Date 25, August 2016 ______________________________________________________________________
 Meeting Evaluation
 The task division issue was discussed in the meeting, which has been resolved by reviewing the code.
+
+Next Meeting Scheduled on 21, August 2016 at 01:15 PM
