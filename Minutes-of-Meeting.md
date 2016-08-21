@@ -93,3 +93,25 @@ Meeting Evaluation
 The task division issue was discussed in the meeting, which has been resolved by reviewing the code.
 
 Next Meeting Scheduled on 21, August 2016 at 01:15 PM
+
+
+
+
+
+### Meeting Minutes for send meeting for Assignment Task 2:
+Project meeting minutes:
+
+Project Team CodeDebuggers Date 21, August 2016 Time 01:15 PM Mode Online (www.bitrix24.com) Topic Static Review of Code (Divide Classes)
+Members present:
+1. Gaganjot Kaur Saini
+2. Manpreet Kaur Walia
+Decisions made:
+Divide the classes among team members.
+Issues log:
+Resolved Issues Code/Classes division___________________________________________
+New Issues N/A_____________________________________________________________  
+Action Item Code/Classes division Person Responsible Respective team members Completion Date 25, August 2016 ______________________________________________________________________
+Meeting Evaluation
+The division of code /classes issue was discussed in the meeting, which has been resolved by reviewing the code.
+Next Meeting Scheduled:
+23, August 2016
