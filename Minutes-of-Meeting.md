@@ -98,7 +98,7 @@ Next Meeting Scheduled on 21, August 2016 at 01:15 PM
 
 
 
-### Meeting Minutes for send meeting for Assignment Task 2:
+### Meeting Minutes for second meeting for Assignment Task 2:
 Project meeting minutes:
 
 Project Team CodeDebuggers Date 21, August 2016 Time 01:15 PM Mode Online (www.bitrix24.com) Topic Static Review of Code (Divide Classes)
@@ -143,7 +143,7 @@ Members present:
 1. Gaganjot Kaur Saini
 2. Manpreet Kaur Walia
 3. Jawwed Aamer Khan
-4. Mir Mohmad Baqir
+4. Mir Mohmad Baquer
 Decisions made:
 Discuss about the work, what is done and the role played by each team member as author, mediator and reviewer. 
 Issues log:
