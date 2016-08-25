@@ -115,3 +115,43 @@ Meeting Evaluation
 The division of code /classes issue was discussed in the meeting, which has been resolved by reviewing the code.
 Next Meeting Scheduled:
 23, August 2016
+
+### ### Meeting Minutes for third meeting for Assignment Task 2:
+Project meeting minutes:
+
+Project Team CodeDebuggers Date 24, August 2016 Time 02:00 PM Mode Online (www.bitrix24.com) Topic Static Review of Code (Divide Classes)
+Members present:
+1. Gaganjot Kaur Saini
+2. Manpreet Kaur Walia
+3. Jawwed Aamer Khan
+Decisions made:
+Discuss about the work, what is done and the role played by Jawwed Aamer Khan and Manpreet Kaur Walia as author and mediator. Also decide about the next role which have to played.
+Issues log:
+Resolved Issues Code/         Decide the Role of each member
+ New Issues N/A                        
+Action Item Code/ Divide roles  division Person Responsible Respective team members Completion Date 25, August 2016 ______________________________________________________________________
+Meeting Evaluation
+The deciding the role /classes issue was discussed in the meeting, which has been resolved by reviewing the code by author and mediator.
+Next Meeting Scheduled:
+25, August 2016
+
+### ### Meeting Minutes for Fourth meeting for Assignment Task 2:
+Project meeting minutes:
+
+Project Team CodeDebuggers Date 25, August 2016 Time 06:30 PM Mode Online (www.bitrix24.com) Topic Static Review of Code (Divide Classes)
+Members present:
+1. Gaganjot Kaur Saini
+2. Manpreet Kaur Walia
+3. Jawwed Aamer Khan
+4. Mir Mohmad Baqir
+Decisions made:
+Discuss about the work, what is done and the role played by each team member as author, mediator and reviewer. 
+Issues log:
+Resolved Issues Code/         Discuss about the completed work
+ New Issues N/A                Nothing        
+Action Item Code/ Discuss completed work  
+Completion Date 25, August 2016 
+Meeting Evaluation
+Dicsuss about all the work done and role played by by each team member.
+No schedule for next meeting. 
+
